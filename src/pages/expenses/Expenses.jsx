@@ -3,8 +3,8 @@ import { supabase } from '../../lib/supabase'
 import { useAuth } from '../../context/AuthContext'
 import { format, parseISO } from 'date-fns'
 import { fetchAll, sum, formatMoney } from '../reports/reportUtils.js'
-import '../reports/Reports.css'
-import './Expenses.css'
+import '../reports/reports.css'
+import './expenses.css'
 
 const CATEGORIES = ['Supplies', 'Utilities', 'Rent', 'Equipment', 'Salary', 'Maintenance', 'Transportation', 'Others']
 const FREQUENCIES = { one_time: 'One time', weekly: 'Weekly', monthly: 'Monthly', quarterly: 'Quarterly', semestral: 'Semestral', yearly: 'Yearly' }

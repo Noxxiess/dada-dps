@@ -2,8 +2,8 @@ import { Fragment, useEffect, useState } from 'react'
 import { supabase } from '../../lib/supabase'
 import { format, parseISO } from 'date-fns'
 import { MONTHS, WEEKS, YEARS, fetchAll, fetchExpenseRows, weekOfMonth, sum, formatMoney } from './reportUtils.js'
-import './Reports.css'
-import './Financial.css'
+import './reports.css'
+import './financial.css'
 
 function tally(rows, getName)
 {

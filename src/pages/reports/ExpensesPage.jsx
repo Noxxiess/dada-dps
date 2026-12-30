@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import Expenses from '../expenses/Expenses'
 import ExpensesReport from './ExpensesReport'
-import './Reports.css'
+import './reports.css'
 
 const TABS = ['Report', 'Records']
 

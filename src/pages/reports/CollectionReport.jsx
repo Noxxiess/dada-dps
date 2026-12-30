@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import { supabase } from '../../lib/supabase'
 import { format, parseISO } from 'date-fns'
 import { fetchAll, sum, formatMoney } from './reportUtils.js'
-import './Reports.css'
+import './reports.css'
 
 function dateRange(from, to)
 {

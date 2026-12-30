@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Icon } from '@iconify/react'
 import { supabase } from '../../lib/supabase'
-import './Stock.css'
+import './stock.css'
 
 const emptyForm = { name: '', discount_type: 'percent', value: '' }
 

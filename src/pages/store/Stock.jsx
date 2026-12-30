@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import { Icon } from '@iconify/react'
 import { supabase } from '../../lib/supabase'
 import { useAuth } from '../../context/AuthContext'
-import './Stock.css'
+import './stock.css'
 
 const emptyItem = { name: '', category: '', unit: 'roll', reorder_level: 0, unit_cost: 0, notes: '' }
 const units = ['roll', 'pc', 'pack', 'ream', 'bottle', 'liter']

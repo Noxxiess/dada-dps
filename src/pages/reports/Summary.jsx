@@ -2,8 +2,8 @@ import { useEffect, useState } from 'react'
 import { supabase } from '../../lib/supabase'
 import { format, parseISO } from 'date-fns'
 import { fetchAll, fetchExpenseRows, weekOfMonth, sum, formatMoney } from './reportUtils.js'
-import './Reports.css'
-import './Summary.css'
+import './reports.css'
+import './summary.css'
 
 const COLORS = ['#6c63ff', '#4facfe', '#ff5c8a', '#ffb400', '#2ecc8f', '#8a8fa8']
 
