@@ -8,6 +8,9 @@ importers:
 
   .:
     dependencies:
+      '@iconify/react':
+        specifier: ^6.0.5
+        version: 6.0.5(react@19.3.1)
       '@supabase/supabase-js':
         specifier: ^2.112.4
         version: 2.120.0
@@ -41,6 +44,14 @@ importers:
         version: 8.4.2
 
 packages:
+
+  '@iconify/react@6.0.5':
+    resolution: {integrity: sha512-0NVoAnrV5d+yx0uDZysI7cJp8/7WItJOz0TUZknKosgNNVsGF+WLChhWrosxyCKWa8LfWrq7eXJZSUT95LKKMA==}
+    peerDependencies:
+      react: '>=18.0.0'
+
+  '@iconify/types@2.0.0':
+    resolution: {integrity: sha512-+wluvCrRhXrhyOmRDJ3q8mux9JkKy5SJ/v8ol2tu4FVjyYvtEzkc/3pK15ET6RKg4b4w4BmTk1+gsCUhf21Ykg==}
 
   '@oxc-project/types@0.161.0':
     resolution: {integrity: sha512-9vJdwWhmlmA/bqykS4fdREI7aDvCjoYucXAB8ARsIZWFLx/1NeNXhTPgQab6ZuDp99exJXBlY1mY/oJf7rXYqg==}
@@ -563,6 +574,13 @@ packages:
         optional: true
 
 snapshots:
+
+  '@iconify/react@6.0.5(react@19.3.1)':
+    dependencies:
+      '@iconify/types': 2.0.0
+      react: 19.3.1
+
+  '@iconify/types@2.0.0': {}
 
   '@oxc-project/types@0.161.0': {}
 
