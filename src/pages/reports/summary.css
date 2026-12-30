@@ -1,0 +1,311 @@
+.sum-filters
+{
+  align-items: flex-end;
+  color-scheme: dark;
+}
+
+.sum-label
+{
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 12px;
+}
+
+.sum-show
+{
+  background: #6c63ff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 22px;
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.sum-show:disabled
+{
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.sum-range
+{
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 13px;
+}
+
+.sum-grid
+{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.sum-chart
+{
+  gap: 16px;
+}
+
+.sum-chart-title
+{
+  color: #ffffff;
+  font-size: 15px;
+}
+
+.sum-donut
+{
+  width: 180px;
+  height: 180px;
+  align-self: center;
+  border-radius: 50%;
+  mask: radial-gradient(circle, transparent 58%, #000000 59%);
+}
+
+.sum-legend
+{
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 13px;
+}
+
+.sum-legend li
+{
+  display: flex;
+  align-items: center;
+}
+
+.sum-name
+{
+  flex: 1;
+}
+
+.sum-dot
+{
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  margin-right: 8px;
+  border-radius: 50%;
+}
+
+.sum-keys
+{
+  display: flex;
+  gap: 16px;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 13px;
+}
+
+.sum-bars
+{
+  display: flex;
+  gap: 24px;
+  overflow-x: auto;
+}
+
+.sum-group
+{
+  flex: 1;
+  min-width: 180px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.sum-columns
+{
+  height: 200px;
+  width: 100%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 4px;
+}
+
+.sum-column
+{
+  height: 100%;
+  width: 56px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 4px;
+}
+
+.sum-value
+{
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.sum-bar
+{
+  width: 22px;
+  border-radius: 4px 4px 0 0;
+}
+
+@media print
+{
+  body:has(.sum) *
+  {
+    visibility: hidden;
+  }
+
+  body:has(.sum) .sum,
+  body:has(.sum) .sum *
+  {
+    visibility: visible;
+    color: #000000 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .sum
+  {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+  }
+
+  .sum .rep-card
+  {
+    background: #ffffff;
+    border-color: #cccccc;
+    break-inside: avoid;
+  }
+
+  .sum-filters
+  {
+    display: none;
+  }
+}
+
+.sum.rep
+{
+  gap: 10px;
+}
+
+.sum .rep-title
+{
+  font-size: 18px;
+}
+
+.sum .rep-select,
+.sum .sum-show,
+.sum .rep-export
+{
+  padding: 6px 12px;
+  font-size: 13px;
+}
+
+.sum .sum-range
+{
+  margin: 0;
+  font-size: 12px;
+}
+
+.sum .rep-cards
+{
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 10px;
+}
+
+.sum .rep-card
+{
+  padding: 12px;
+  gap: 4px;
+}
+
+.sum .rep-card-value
+{
+  font-size: 19px;
+}
+
+.sum .rep-card-label
+{
+  font-size: 11px;
+}
+
+.sum .sum-chart
+{
+  gap: 8px;
+}
+
+.sum .sum-chart-title
+{
+  font-size: 13px;
+  margin: 0;
+}
+
+.sum .sum-keys
+{
+  font-size: 11px;
+}
+
+.sum .sum-columns
+{
+  height: 110px;
+}
+
+.sum .sum-group
+{
+  gap: 2px;
+  min-width: 130px;
+}
+
+.sum .sum-column
+{
+  width: 40px;
+}
+
+.sum .sum-bar
+{
+  width: 16px;
+}
+
+.sum .sum-value
+{
+  font-size: 10px;
+}
+
+.sum .sum-bars
+{
+  gap: 8px;
+}
+
+.sum .sum-grid
+{
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 10px;
+}
+
+.sum .sum-donut
+{
+  width: 100px;
+  height: 100px;
+}
+
+.sum .sum-legend
+{
+  gap: 2px;
+  font-size: 11px;
+}
+
+.sum .sum-dot
+{
+  width: 8px;
+  height: 8px;
+  margin-right: 6px;
+}

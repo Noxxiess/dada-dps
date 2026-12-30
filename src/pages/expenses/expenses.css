@@ -1,0 +1,380 @@
+.exp
+{
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.exp-header
+{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.exp-title
+{
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.exp-filters
+{
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.exp-date
+{
+  background: #1a1a2e;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
+  padding: 9px 14px;
+  color: #ffffff;
+  font-size: 14px;
+  outline: none;
+}
+
+.exp-date:focus { border-color: #6c63ff; }
+
+.exp-btn--new
+{
+  background: linear-gradient(135deg, #6c63ff, #4facfe);
+  border: none;
+  border-radius: 10px;
+  padding: 10px 20px;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.exp-btn--new:hover { opacity: 0.85; }
+
+.exp-cards
+{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.exp-card
+{
+  background: #1a1a2e;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 14px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.exp-card-label
+{
+  color: rgba(255, 255, 255, 0.45);
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.exp-card-value
+{
+  color: #ffffff;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.exp-card-value--red { color: #ff5050; }
+.exp-card-value--yellow { color: #ffb400; }
+.exp-card-value--blue { color: #4facfe; }
+
+.exp-table-wrap
+{
+  background: #1a1a2e;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.exp-table
+{
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.exp-table th
+{
+  background: rgba(255, 255, 255, 0.03);
+  color: rgba(255, 255, 255, 0.4);
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.exp-table td
+{
+  padding: 13px 16px;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 14px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+.exp-table tr:last-child td { border-bottom: none; }
+.exp-table tr:hover td { background: rgba(255,255,255,0.02); }
+
+.exp-amount { color: #ff5050; font-weight: 600; }
+
+.exp-category
+{
+  background: rgba(108,99,255,0.12);
+  border: 1px solid rgba(108,99,255,0.2);
+  color: #a89cff;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.exp-empty
+{
+  text-align: center;
+  padding: 48px;
+  color: rgba(255,255,255,0.25);
+  font-size: 14px;
+}
+
+.exp-btn--delete
+{
+  background: rgba(255,80,80,0.1);
+  border: 1px solid rgba(255,80,80,0.2);
+  border-radius: 6px;
+  padding: 5px 12px;
+  color: #ff6b6b;
+  font-size: 12px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.exp-btn--delete:hover { background: rgba(255,80,80,0.2); }
+
+/* Modal */
+.exp-overlay
+{
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.exp-modal
+{
+  background: #1a1a2e;
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 16px;
+  padding: 28px;
+  width: 100%;
+  max-width: 440px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.exp-modal-header
+{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.exp-modal-title
+{
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.exp-modal-close
+{
+  background: rgba(255,255,255,0.06);
+  border: none;
+  border-radius: 8px;
+  padding: 6px 12px;
+  color: rgba(255,255,255,0.5);
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.exp-field
+{
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.exp-label
+{
+  color: rgba(255,255,255,0.5);
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.exp-input
+{
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 8px;
+  padding: 10px 14px;
+  color: #ffffff;
+  font-size: 14px;
+  outline: none;
+}
+
+.exp-input:focus { border-color: #6c63ff; }
+.exp-input::placeholder { color: rgba(255,255,255,0.2); }
+
+.exp-select
+{
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 8px;
+  padding: 10px 14px;
+  color: #ffffff;
+  font-size: 14px;
+  outline: none;
+}
+
+.exp-select:focus { border-color: #6c63ff; }
+.exp-select option { background: #1a1a2e; }
+
+.exp-modal-footer
+{
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.exp-btn--cancel
+{
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 8px;
+  padding: 10px 20px;
+  color: rgba(255,255,255,0.6);
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.exp-btn--save
+{
+  background: linear-gradient(135deg, #6c63ff, #4facfe);
+  border: none;
+  border-radius: 8px;
+  padding: 10px 24px;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.exp-btn--save:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.exp-toolbar
+{
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 20px;
+  padding: 20px;
+  background: #1a1a2e;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 14px;
+  color-scheme: dark;
+}
+
+.exp-search
+{
+  flex: 1;
+  min-width: 240px;
+}
+
+.exp-toolbar .exp-input,
+.exp-toolbar .exp-select,
+.exp-toolbar button
+{
+  height: 42px;
+}
+
+.exp-toolbar-buttons
+{
+  display: flex;
+  gap: 12px;
+}
+
+.exp-actions
+{
+  display: flex;
+  gap: 8px;
+}
+
+.exp-btn--edit
+{
+  background: rgba(79, 172, 254, 0.1);
+  border: 1px solid rgba(79, 172, 254, 0.25);
+  border-radius: 6px;
+  padding: 5px 12px;
+  color: #4facfe;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.exp-btn--edit:hover
+{
+  background: rgba(79, 172, 254, 0.2);
+}
+
+.exp-btn--cancel:hover
+{
+  border-color: #6c63ff;
+}
+
+.exp-modal
+{
+  max-width: 540px;
+}
+
+.exp-form-grid
+{
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.exp-field--wide
+{
+  grid-column: 1 / -1;
+}
+
+.exp-toolbar-total
+{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+  margin-left: auto;
+}
+
+.exp-toolbar-total .exp-card-value
+{
+  font-size: 20px;
+}

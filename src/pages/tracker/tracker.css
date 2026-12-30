@@ -1,0 +1,243 @@
+.trk-stats
+{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px;
+  color: #8d8da6;
+  font-size: 13px;
+}
+
+.trk-stat strong
+{
+  margin-right: 6px;
+  color: #f2f2f7;
+  font-size: 22px;
+  font-variant-numeric: tabular-nums;
+}
+
+.trk-stat--warn strong
+{
+  color: #ff5050;
+}
+
+.trk-stat--money strong
+{
+  color: #ffb400;
+}
+
+.trk-filters
+{
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.trk-chip
+{
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  background: transparent;
+  border: 1px solid #2c2c46;
+  border-radius: 20px;
+  color: #8d8da6;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.trk-chip:hover
+{
+  color: #ffffff;
+}
+
+.trk-chip--on
+{
+  background: rgba(108, 99, 255, 0.18);
+  border-color: #6c63ff;
+  color: #ffffff;
+}
+
+.trk-chip strong
+{
+  color: #a89cff;
+}
+
+.trk-sheet-wrap
+{
+  overflow-x: auto;
+  color-scheme: dark;
+}
+
+.trk-sheet
+{
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.trk-sheet th
+{
+  padding: 10px 12px;
+  border: none;
+  border-bottom: 1px solid #24243a;
+  color: rgba(255, 255, 255, 0.4);
+  font-size: 13px;
+  font-weight: 500;
+  text-align: left;
+  white-space: nowrap;
+  user-select: none;
+}
+
+.trk-sheet th.trk-sortable
+{
+  cursor: pointer;
+}
+
+.trk-sheet th.trk-sortable:hover
+{
+  color: #ffffff;
+}
+
+.trk-sort-icon
+{
+  margin-left: 4px;
+  color: #a89cff;
+  vertical-align: middle;
+}
+
+.trk-sheet td
+{
+  height: 56px;
+  padding: 8px 12px;
+  border: none;
+  border-bottom: 1px solid #24243a;
+  color: rgba(255, 255, 255, 0.8);
+  white-space: nowrap;
+}
+
+.trk-sheet tbody tr:hover td
+{
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.trk-sheet .trk-row--done td
+{
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.trk-sheet td.trk-notes
+{
+  max-width: 220px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.trk-sheet td.trk-num
+{
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.trk-sheet td.trk-due--late
+{
+  color: #ff6b6b;
+  font-weight: 600;
+}
+
+.trk-sheet td.trk-due--today
+{
+  color: #ffd23f;
+  font-weight: 600;
+}
+
+.trk-sheet td.trk-flag-cell
+{
+  width: 56px;
+  padding: 0;
+}
+
+.trk-flag
+{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 38px;
+  background: transparent;
+  border: none;
+  color: rgba(255, 255, 255, 0.18);
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.trk-flag:hover
+{
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.trk-flag--on,
+.trk-flag--on:hover
+{
+  color: #ff5050;
+}
+
+.trk-sheet td.trk-stage-cell
+{
+  min-width: 200px;
+  padding: 0 14px;
+}
+
+.trk-sheet select.trk-stage
+{
+  width: 100%;
+  height: 30px;
+  padding: 0 12px;
+  background: color-mix(in srgb, var(--stage) 16%, transparent);
+  border: none;
+  border-radius: 20px;
+  box-shadow: none;
+  color: var(--stage);
+  font-size: 12px;
+  font-weight: 700;
+  outline: none;
+  cursor: pointer;
+}
+
+.trk-sheet select.trk-stage:focus-visible
+{
+  box-shadow: 0 0 0 2px var(--stage);
+}
+
+.trk-sheet select.trk-stage option
+{
+  background: #1a1a2e;
+  color: #ffffff;
+}
+
+.trk-sheet td.trk-empty-row
+{
+  height: auto;
+  padding: 40px;
+  color: rgba(255, 255, 255, 0.25);
+  text-align: center;
+}
+
+.trk-sheet td.trk-more-cell
+{
+  padding: 0;
+}
+
+.trk-more
+{
+  width: 100%;
+  padding: 12px;
+  background: transparent;
+  border: none;
+  color: #a89cff;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}

@@ -1,0 +1,396 @@
+.inv
+{
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.inv-header
+{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.inv-title
+{
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.inv-btn--new
+{
+  background: linear-gradient(135deg, #6c63ff, #4facfe);
+  border: none;
+  border-radius: 10px;
+  padding: 10px 20px;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.inv-btn--new:hover
+{
+  opacity: 0.85;
+}
+
+.inv-search
+{
+  background: #1a1a2e;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
+  padding: 9px 14px;
+  color: #ffffff;
+  font-size: 14px;
+  outline: none;
+  width: 260px;
+}
+
+.inv-search:focus
+{
+  border-color: #6c63ff;
+}
+
+.inv-search::placeholder
+{
+  color: rgba(255, 255, 255, 0.25);
+}
+
+.inv-table-wrap
+{
+  background: #1a1a2e;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.inv-table
+{
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.inv-table th
+{
+  background: rgba(255, 255, 255, 0.03);
+  color: rgba(255, 255, 255, 0.4);
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.inv-table td
+{
+  padding: 13px 16px;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 14px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+.inv-table tr:last-child td
+{
+  border-bottom: none;
+}
+
+.inv-table tr:hover td
+{
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.inv-price
+{
+  color: #00c878;
+  font-weight: 600;
+}
+
+.inv-badge
+{
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.inv-badge--area
+{
+  background: rgba(79, 172, 254, 0.12);
+  color: #4facfe;
+}
+
+.inv-badge--piece
+{
+  background: rgba(108, 99, 255, 0.12);
+  color: #a89cff;
+}
+
+.inv-status--active
+{
+  color: #00c878;
+  font-weight: 600;
+}
+
+.inv-status--inactive
+{
+  color: #ff5050;
+  font-weight: 600;
+}
+
+.inv-actions
+{
+  display: flex;
+  gap: 6px;
+}
+
+.inv-btn--edit
+{
+  background: rgba(108, 99, 255, 0.12);
+  border: 1px solid rgba(108, 99, 255, 0.2);
+  border-radius: 6px;
+  padding: 5px 12px;
+  color: #a89cff;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.inv-btn--edit:hover
+{
+  background: rgba(108, 99, 255, 0.22);
+}
+
+.inv-btn--off
+{
+  background: rgba(255, 80, 80, 0.1);
+  border: 1px solid rgba(255, 80, 80, 0.2);
+  border-radius: 6px;
+  padding: 5px 12px;
+  color: #ff6b6b;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.inv-btn--off:hover
+{
+  background: rgba(255, 80, 80, 0.2);
+}
+
+.inv-btn--on
+{
+  background: rgba(0, 200, 120, 0.1);
+  border: 1px solid rgba(0, 200, 120, 0.2);
+  border-radius: 6px;
+  padding: 5px 12px;
+  color: #00c878;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.inv-btn--on:hover
+{
+  background: rgba(0, 200, 120, 0.2);
+}
+
+.inv-empty
+{
+  text-align: center;
+  padding: 48px;
+  color: rgba(255, 255, 255, 0.25);
+  font-size: 14px;
+}
+
+.inv-overlay
+{
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+  padding: 24px;
+}
+
+.inv-modal
+{
+  background: #1a1a2e;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 28px;
+  width: 100%;
+  max-width: 460px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.inv-modal-header
+{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.inv-modal-title
+{
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.inv-modal-close
+{
+  background: rgba(255, 255, 255, 0.06);
+  border: none;
+  border-radius: 8px;
+  padding: 6px 12px;
+  color: rgba(255, 255, 255, 0.5);
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.inv-form-row
+{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.inv-field
+{
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.inv-label
+{
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.inv-input
+{
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
+  padding: 10px 14px;
+  color: #ffffff;
+  font-size: 14px;
+  outline: none;
+}
+
+.inv-input:focus
+{
+  border-color: #6c63ff;
+}
+
+.inv-input::placeholder
+{
+  color: rgba(255, 255, 255, 0.2);
+}
+
+.inv-select
+{
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
+  padding: 10px 14px;
+  color: #ffffff;
+  font-size: 14px;
+  outline: none;
+}
+
+.inv-select:focus
+{
+  border-color: #6c63ff;
+}
+
+.inv-select option
+{
+  background: #1a1a2e;
+}
+
+.inv-example
+{
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 10px;
+  padding: 12px 14px;
+  color: rgba(255, 255, 255, 0.55);
+  font-size: 13px;
+}
+
+.inv-example strong
+{
+  color: #00c878;
+}
+
+.inv-error
+{
+  background: rgba(255, 80, 80, 0.1);
+  border: 1px solid rgba(255, 80, 80, 0.3);
+  color: #ff6b6b;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+.inv-modal-footer
+{
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.inv-btn--cancel
+{
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
+  padding: 10px 20px;
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.inv-btn--save
+{
+  background: linear-gradient(135deg, #6c63ff, #4facfe);
+  border: none;
+  border-radius: 8px;
+  padding: 10px 24px;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.inv-btn--save:disabled
+{
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.inv-try
+{
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.inv-input--sm
+{
+  width: 70px;
+  padding: 6px 10px;
+}
